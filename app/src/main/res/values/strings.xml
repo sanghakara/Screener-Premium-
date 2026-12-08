@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Vantage</string>
+    <string name="nav_screener">Screener</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="action_sync_live">Sync Live Quotes</string>
+    <string name="action_add_ticker">Add Ticker</string>
+    <string name="action_add_filter">Add Filter</string>
+    <string name="action_save_screen">Save Screen</string>
+    <string name="action_clear_filters">Reset</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_create_alert">Create Alert</string>
+    <string name="action_compare">Compare</string>
+    <string name="empty_screener_title">No stocks match your rules</string>
+    <string name="empty_screener_subtitle">Loosen a threshold, switch logic from AND to OR, or reset filters to explore the full universe.</string>
+    <string name="empty_watchlist_title">Your watchlist is empty</string>
+    <string name="empty_watchlist_subtitle">Star stocks from the screener or detail view to monitor their technical signals and fundamentals here.</string>
+</resources>

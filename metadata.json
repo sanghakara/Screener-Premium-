@@ -1,0 +1,6 @@
+{
+  "name": "Vantage",
+  "description": "Custom technical indicator and financial metrics stock screener with live market data, interactive query builder, and multi-factor chart diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
